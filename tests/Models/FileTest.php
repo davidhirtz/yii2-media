@@ -291,7 +291,7 @@ class FileTest extends TestCase
 
         self::assertSame(Transformation::NAME_ADMIN, $transformation->name);
         self::assertSame($extension, $transformation->extension);
-        self::assertSame(120, $transformation->width);
+        self::assertSame(256, $transformation->width);
         self::assertFileExists($transformation->getFilePath());
         self::assertStringEndsWith("/admin/$file->basename.$extension", (string)$file->getPreviewUrl());
 

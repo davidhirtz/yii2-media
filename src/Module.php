@@ -371,7 +371,7 @@ class Module extends \Hirtz\Skeleton\Base\Module
     {
         return [
             Transformation::NAME_ADMIN => Transformation::make(Transformation::NAME_ADMIN)
-                ->width(120),
+                ->width(256),
             Transformation::NAME_OPEN_GRAPH => Transformation::make(Transformation::NAME_OPEN_GRAPH)
                 ->width(1200)
                 ->height(630)

@@ -1,3 +1,7 @@
+## Unreleased
+
+- Changed the `admin` transformation to 256 pixels wide, twice the admin thumbnail
+
 ## 3.28.0 (November 21, 2026)
 
 - Added `FireflyImageGenerator::$statusHost` and `$maxImageSize`

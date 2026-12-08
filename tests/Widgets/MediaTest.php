@@ -225,10 +225,7 @@ class MediaTest extends TestCase
             ->extension(null)
             ->transformations(['xs']);
 
-        $needle = Source::make()
-            ->type('image/webp')
-            ->src('/uploads/default/xs/test-1.webp')
-            ->render();
+        $needle = '<source type="image/webp" srcset="/uploads/default/xs/test-1.webp 400w">';
 
         $this->assertStringContainsString($needle, $picture->render(true));
 

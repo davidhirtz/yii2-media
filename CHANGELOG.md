@@ -1,4 +1,4 @@
-## Unreleased
+## 3.29.0 (December 12, 2026)
 
 - Changed the `admin` transformation to 256 pixels wide, twice the admin thumbnail
 

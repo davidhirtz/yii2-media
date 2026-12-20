@@ -58,7 +58,7 @@ class FileActiveDataProvider extends ActiveDataProvider
     }
 
     /**
-     * @param array<string, mixed>|Pagination|bool $value
+     * @param array<string, mixed>|Pagination|false $value
      */
     #[Override]
     public function setPagination($value): void
